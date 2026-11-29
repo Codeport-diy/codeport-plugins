@@ -44,5 +44,6 @@ findings, with a reason. It cannot be done from here; never try to work around a
 
 - Only deploy or roll back when the user asked for it. Never deploy as a side effect of another task.
 - If the tool answers that the user is not an admin, say that an admin of their organization has to do it.
-- Settings such as variables, databases, domains and auto-deploy are changed in the Codeport web app.
+- Variables (passwords, keys, SMTP settings) are never asked for in the chat: when a deploy is blocked for missing variables, ask the user to run `npx codeport env <owner/repo>` in their terminal (hidden input, values go straight to Codeport; Enter marks one not needed), then deploy again.
+- Databases, domains and auto-deploy are changed in the Codeport web app.
 - If a tool answers that nobody is signed in, run the `codeport-sign-in` skill and then continue.
