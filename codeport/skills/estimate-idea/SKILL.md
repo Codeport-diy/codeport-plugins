@@ -12,12 +12,13 @@ Use this when there is an idea and no code yet. For code that exists, use the `w
    to fill the biggest gap, then go on.
 2. Ask how many hours a day the user can spend on it and whether they are new to building apps or experienced,
    unless they already said. Skip the question if they want a quick answer.
-3. Call `estimate_idea` with `idea`, and `hoursPerDay` and `pace` when known. The description is sent to
+3. Call `estimate_idea` with `idea`, and `hoursPerDay` and `pace` when known (without `pace`, Codeport takes it
+   from the user's Codeport level). The description is sent to
    Codeport AI; tell the user before you send it if it holds anything they may not want to share, and never
    put secrets, keys or customer data in it.
 4. Present the answer briefly:
    - the proposed stack, in one line;
-   - effort: hours and calendar days at their pace;
+   - effort: the likely working days at their pace (the answer's "about N working days"), not the extremes;
    - which AI coding plan to buy and why;
    - hosting: the recommended platform and its monthly cost.
 5. To show an earlier estimate again, call `estimate_idea` with `ideaId`. For "what if I had 2 hours a day",

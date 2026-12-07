@@ -11,7 +11,7 @@ description: Analyze the project with Codeport and recommend where to host it - 
    only the stack profile is sent to Codeport, never the code or secret values. The project is saved in the
    organization's catalog.
 2. Ask about the expected load only if the user cares about precision. Otherwise use the default scenario. The
-   scenarios are team (~50 users), department (~500) and company (~5,000); the user may give their own users,
+   scenarios are low scale (`team`, ~50 users), medium scale (`department`, ~500) and high scale (`company`, ~5,000); the user may give their own users,
    requests per day and data size. Ask for Europe or US pricing only when it matters to them.
 3. Call `recommend_target` with the same load. Present:
    - the best fit and the two or three reasons that decide it;
