@@ -1,0 +1,14 @@
+{
+  "name": "iambusy",
+  "version": "1.0.0",
+  "description": "Tasks across every project and area of life, shared with your team, with its own calendar: see what's due, turn notes into tasks, plan the week. Built and deployed with Codeport.",
+  "author": {
+    "name": "Codeport Ltd.",
+    "email": "support@codeport.diy",
+    "url": "https://iambusy.today"
+  },
+  "homepage": "https://iambusy.today",
+  "repository": "https://github.com/codeport-diy/codeport-plugins",
+  "license": "UNLICENSED",
+  "keywords": ["tasks", "todo", "calendar", "productivity", "team"]
+}

@@ -1,12 +1,32 @@
 {
   "name": "codeport",
-  "interface": { "displayName": "Codeport" },
+  "interface": {
+    "displayName": "Codeport"
+  },
   "plugins": [
     {
       "name": "codeport",
-      "source": { "source": "local", "path": "./codeport" },
-      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "source": {
+        "source": "local",
+        "path": "./codeport"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
       "category": "Developer Tools"
+    },
+    {
+      "name": "iambusy",
+      "source": {
+        "source": "local",
+        "path": "./iambusy"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }

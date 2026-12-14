@@ -48,3 +48,14 @@ Secret values and your session are never shown to the AI.
 
 This repository is published from Codeport's main repository; changes made here are overwritten by the next
 release. Questions: info@codeport.diy · https://codeport.diy
+
+## Also in this marketplace: I'm busy
+
+**I'm busy** — tasks and a calendar across all your projects, shared with your team, built and deployed with
+Codeport. Ask your agent _"What's due today?"_ or _"Turn these notes into tasks"_.
+
+```
+/plugin install iambusy@codeport
+```
+
+In Codex, install **I'm busy** from `/plugins`. You sign in to I'm busy once when you install.

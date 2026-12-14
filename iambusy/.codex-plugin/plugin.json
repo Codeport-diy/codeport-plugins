@@ -1,0 +1,32 @@
+{
+  "name": "iambusy",
+  "version": "1.0.0",
+  "description": "Tasks across every project and area of life, shared with your team, with its own calendar: see what's due, turn notes into tasks, plan the week. Built and deployed with Codeport.",
+  "author": {
+    "name": "Codeport Ltd.",
+    "email": "support@codeport.diy",
+    "url": "https://iambusy.today"
+  },
+  "homepage": "https://iambusy.today",
+  "repository": "https://github.com/codeport-diy/codeport-plugins",
+  "license": "UNLICENSED",
+  "keywords": ["tasks", "todo", "calendar", "productivity", "team"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "I'm busy",
+    "shortDescription": "Tasks and calendar across all your projects",
+    "longDescription": "I'm busy keeps tasks for every project and area of life in one place, grouped into domains you can share with your team, with a calendar that also shows Microsoft 365 and calendar links. From your coding agent: list what's due, turn notes or a plan into tasks, add a summary to a task, book a meeting. Sign in once when you install. Built and deployed with Codeport (codeport.diy).",
+    "developerName": "Codeport Ltd.",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://iambusy.today",
+    "defaultPrompt": [
+      "What's due today?",
+      "Turn these notes into tasks in my Codeport domain",
+      "Add this summary to the task about the release"
+    ],
+    "brandColor": "#5B5CF0",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

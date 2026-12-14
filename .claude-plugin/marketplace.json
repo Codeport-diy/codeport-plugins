@@ -5,7 +5,7 @@
     "email": "info@codeport.diy"
   },
   "metadata": {
-    "description": "The Codeport plugin: hosting cost, where to deploy, security check and deploy."
+    "description": "The Codeport plugin (hosting cost, where to deploy, security check and deploy) and I'm busy, a task app deployed with Codeport."
   },
   "plugins": [
     {
@@ -15,6 +15,14 @@
       "version": "0.13.0",
       "category": "development",
       "homepage": "https://codeport.diy"
+    },
+    {
+      "name": "iambusy",
+      "source": "./iambusy",
+      "description": "Tasks and calendar across all your projects, shared with your team. Built and deployed with Codeport.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://iambusy.today"
     }
   ]
 }
